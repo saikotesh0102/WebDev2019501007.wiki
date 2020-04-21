@@ -8,7 +8,8 @@ On the book page, users should be able to submit a review: consisting of a ratin
 
 When a user wants to write a review for a book, first we will check in the database whether they have given any review or not then, if the user havnen't given any review until then, they will get a chance to post their opinion(Here data is added to the DB). If user has already given a review then they can only edit it, they can't write a new review all together(Here data will be updated).
 
-For rating purpose I will be using stars or smilies as shown in the picture below along woth a text box for the review. And the overall rating of a book will also be given. 
+For rating purpose I will be using stars or smilies as shown in the picture below along with a text box for the review. And the overall rating of a book will also be given. 
+
 Below added pictures will give you a brief understanding of my idea
 ![Overall Review](https://drive.google.com/file/d/1mlwiw7ap9g1bTc8FAlPeC61JA2qm6kvx/view?usp=sharing)
 ![Each Book Review](https://drive.google.com/file/d/1zeLEbodAaTKEPTUpSe5_Tocv6zUuBSUb/view?usp=sharing)
