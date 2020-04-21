@@ -5,7 +5,14 @@ On your book page, you should also display (if available) the average rating and
 
 ## Acceptance criteria
 
+
+
 ## Technical Requirements
+* Python  * Python flask
+* HTML    * PostGreSQL
+* JSON    * Goodreads API
+* CSS
+* SQL
 
 ## Functional Requirements
 
