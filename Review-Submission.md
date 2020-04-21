@@ -17,7 +17,10 @@ python, HTML, CSS, SQL, JSON
 ### Environments: 
 Python Flask, PostgreSQL, Goodreads API
 
-## Functional Requirementsreview page in html
+## Functional Requirements
+
+The one who has already reviewed should only be able to edit the same review and not be able to write a new one. And as the reviews change the overall rating of a book should also be changed accordingly.  
+
 ## Testing
 
 Unit Testing
