@@ -13,7 +13,7 @@ For rating purpose I will be using stars or smilies as shown in the picture belo
 Below added pictures will give you a brief understanding of my idea
 
 ![Overall Review](https://drive.google.com/file/d/1mlwiw7ap9g1bTc8FAlPeC61JA2qm6kvx/view?usp=sharing)
-![Each Book Review](https://drive.google.com/file/d/1zeLEbodAaTKEPTUpSe5_Tocv6zUuBSUb/view?usp=sharing)
+![Each Book Review](https://drive.google.com/file/d/1mlwiw7ap9g1bTc8FAlPeC61JA2qm6kvx/view?usp=sharing)
 
 ## Technical Requirements
 
