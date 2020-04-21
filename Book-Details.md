@@ -5,7 +5,7 @@ On your book page, you should also display (if available) the average rating and
 
 ## Acceptance criteria
 
-
+A layout Which has a book image on the left side with the Average rating for the Book and Number of the reviews for the Book. Book Details with the Name, Author and Publication year on the beside of the book. Review button at the bottom if the user hasn't reviewed the book before. If reviewed, Edit the Review option instead of just review.
 
 ## Technical Requirements
 ### Languages : 
