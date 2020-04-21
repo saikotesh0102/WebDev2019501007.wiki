@@ -8,11 +8,16 @@ On your book page, you should also display (if available) the average rating and
 
 
 ## Technical Requirements
-* Python  * Python flask
-* HTML    * PostGreSQL
-* JSON    * Goodreads API
+### Languages : 
+* Python
+* HTML  
+* JSON 
 * CSS
 * SQL
+### FrameWorks
+* Python flask
+* Goodreads API
+* PostGreSQL
 
 ## Functional Requirements
 
