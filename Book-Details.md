@@ -26,7 +26,7 @@ This is the Layout.
 
 ## Functional Requirements
 
-The one who has already reviewed should only be able to edit the same review and not be able to write a new one(Multiple reviews are not allowed). And as the reviews change the overall rating of a book should be updated accordingly.
+The user who has already reviewed should only be able to edit the same review and not be able to write a new one(Multiple reviews are not allowed). And as the reviews change the overall rating of a book should be updated accordingly.
 
 ## Testing
 
