@@ -7,8 +7,10 @@ On the book page, users should be able to submit a review: consisting of a ratin
 ## Proposal for Acceptance Criteria
 ## Technical Requirements
 
-Languages: python, HTML, CSS, SQL, JSON
-Environments: Python Flask, PostgreSQL, Goodreads API
+### Languages: 
+python, HTML, CSS, SQL, JSON
+### Environments: 
+Python Flask, PostgreSQL, Goodreads API
 
 ## Functional Requirements
 ## Testing
