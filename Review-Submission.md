@@ -5,6 +5,11 @@
 On the book page, users should be able to submit a review: consisting of a rating on a scale of 1 to 5, as well as a text component to the review where the user can write their opinion about a book. Users should not be able to submit multiple reviews for the same book.
 
 ## Proposal for Acceptance Criteria
+
+When a user wants to write a review for a book, first we will check in the database whether they have given any review or not then, if the user havnen't given any review until then, they will get a chance to post their opinion(Here data is added to the DB). If user has already given a review then they can only edit it, they can't write a new review all together(Here data will be updated). And the overall rating of a book will also be given. Below added pictures will give you a brief understanding of my idea
+![Overall Review](https://drive.google.com/file/d/1mlwiw7ap9g1bTc8FAlPeC61JA2qm6kvx/view?usp=sharing)
+![Each Book Review](https://drive.google.com/file/d/1zeLEbodAaTKEPTUpSe5_Tocv6zUuBSUb/view?usp=sharing)
+
 ## Technical Requirements
 
 ### Languages: 
@@ -12,7 +17,7 @@ python, HTML, CSS, SQL, JSON
 ### Environments: 
 Python Flask, PostgreSQL, Goodreads API
 
-## Functional Requirements
+## Functional Requirementsreview page in html
 ## Testing
 
 Unit Testing
