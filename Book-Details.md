@@ -7,6 +7,11 @@ On your book page, you should also display (if available) the average rating and
 
 A layout Which has a book image on the left side with the Average rating for the Book and Number of the reviews for the Book. Book Details with the Name, Author and Publication year on the beside of the book. Review button at the bottom if the user hasn't reviewed the book before. If reviewed, Edit the Review option instead of just review.
 
+This is the Layout.
+
+![IMG_20200421_195849770](https://user-images.githubusercontent.com/55688250/79878457-103a8a00-840b-11ea-87ca-f613bbabd77e.jpg)
+
+
 ## Technical Requirements
 ### Languages : 
 * Python
