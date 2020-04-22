@@ -12,8 +12,9 @@ For rating purpose I will be using stars or smilies as shown in the picture belo
 
 Below added pictures will give you a brief understanding of my idea
 
-![Overall Review](https://drive.google.com/file/d/1mlwiw7ap9g1bTc8FAlPeC61JA2qm6kvx/view?usp=sharing)
-![Each Book Review](https://drive.google.com/file/d/1mlwiw7ap9g1bTc8FAlPeC61JA2qm6kvx/view?usp=sharing)
+![WhatsApp Image 2020-04-22 at 10 36 43](https://user-images.githubusercontent.com/53541170/79943836-972d4800-8487-11ea-96d7-a83d449e3ea4.jpeg)
+
+![2020-04-22 (3)](https://user-images.githubusercontent.com/53541170/79943854-a4e2cd80-8487-11ea-99a3-aa465476a1ce.png)
 
 ## Technical Requirements
 
