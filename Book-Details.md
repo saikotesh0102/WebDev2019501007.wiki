@@ -26,7 +26,9 @@ This is the Layout.
 
 ## Functional Requirements
 
-The user who has already reviewed should only be able to edit the same review and not be able to write a new one(Multiple reviews are not allowed). And as the reviews change the overall rating of a book should be updated accordingly.
+**Front End : **The user who has already reviewed should only be able to edit the same review and not be able to write a new one(Multiple reviews are not allowed). And as the reviews change the overall rating of a book should be updated accordingly.
+
+**Server End : ** Once the user Sends the request to get to the book Details Page, it will be redirected to the URI /Nameofthebook. If the book has a review already given by the user then it will be retrieved from the database and Displayed to the user with an option to Edit or Delete the Review.
 
 ## Testing
 
