@@ -26,6 +26,8 @@ Python Flask, PostgreSQL, Goodreads API
 
 The one who has already reviewed should only be able to edit the same review and not be able to write a new one. And as the reviews change the overall rating of a book should also be changed accordingly.  
 
+To do the same which I mentioned above I need a database named Review in which I will have ISBN(int,primary key of books) of the book, emailID(email,primary key) of the user, rating(real number) given to the book and the review(none/text) if it is given.
+
 ## Testing
 
 Unit Testing
