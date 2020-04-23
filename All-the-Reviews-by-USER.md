@@ -6,3 +6,12 @@ There will be a text field to search, when searched by user name or an email the
 
 Below is the design for it
 ![09b0833a-4dce-4eaa-b3c5-84a3d097b0e8](https://user-images.githubusercontent.com/55688250/80107345-96380b80-8598-11ea-80ea-ccca59759c4f.jpg)
+
+# Technical Requirements
+Python,HTML,SQL,CSS,JSON
+
+# Functional Requirements
+First need to check whether searched user is registered or not. If registered then collect the data where he has given reviews for the books.
+
+# Testing
+Unit Testing
