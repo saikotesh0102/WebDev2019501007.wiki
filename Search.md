@@ -5,7 +5,7 @@ On the book page, users should be able to submit a review: consisting of a ratin
 These feild is used for search for a book once they logged into search page. Users should be able to type in the ISBN number of a book, the title of a book, or the author of a book. After performing the search, website should display a list of possible matching results, or some sort of message if there were no matches. If the user typed in only part of a title, ISBN, or author name, your search page should find matches for those as well.
 
 Design of the search page
-![20200412_120325](https://user-images.githubusercontent.com/55693530/80273828-5d607980-86f3-11ea-9bce-8485f3c262cf.jpg)
+
 ## Technical Requirements
 Python,HTML,SQL,CSS,JSON
 ## Functional Requirements
